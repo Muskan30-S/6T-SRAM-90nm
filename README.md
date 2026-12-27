@@ -11,19 +11,19 @@ Schematic, layout and transient simulation of a six-transistor SRAM cell in Cade
 | Supply voltage | 1.8 V |
 
 ## Schematic
-![Schematic](images/schematic.jpg)
+![Schematic](schematic.jpg)
 
 Two cross-coupled inverters store one bit on Q and QB. Two NMOS access transistors, controlled by the word line (WL), connect these nodes to BL and BLBAR.
 
 ## Layout
-![Layout](images/layout.jpg)
+![Layout](layout.jpg)
 
 With device labels:
 
-![Labeled layout](images/layout_labeled.jpg)
+![Labeled layout](layout_labeled.jpg)
 
 ## Transient simulation
-![Waveform](images/waveform.jpg)
+![Waveform](waveform.jpg)
 
 - WL high: Q and QB follow the bit lines (write).
 - WL low: the cell holds its stored value.
