@@ -32,6 +32,3 @@ With device labels:
 - Simulate at the 1 V rating of the devices
 - Size transistors for read stability
 - Verify read with precharged bit lines, and measure SNM
-
-## Collaboration
-Joint project with N U Surya Kiran. [Original repository](https://github.com/uga961/CMOS_6_T_SRAM).
